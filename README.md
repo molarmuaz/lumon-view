@@ -1,6 +1,6 @@
 <div align="center">
 
-# LUMON
+# LUMON VIEW
 
 <img src="media/demo.gif" alt="Lumon demo" width="100%">
 
@@ -38,9 +38,8 @@ Records open in the native editor. Right-click for open, rename, move, reveal or
 ## Install
 
 1. Get `main.js`, `manifest.json` and `styles.css`.
-2. Copy them into `<your-vault>/.obsidian/plugins/lumon/`.
-3. Enable **Lumon** under **Settings → Community plugins**.
-4. Open it from the ribbon grid icon, or run **Lumon: Open workstation**.
+2. Copy them into `<your-vault>/.obsidian/plugins/lumon-view/`.
+3. Enable **Lumon View** under **Settings → Community plugins**.
 
 ## Controls
 
@@ -60,7 +59,7 @@ Records open in the native editor. Right-click for open, rename, move, reveal or
 <summary><b>Settings</b></summary>
 <br>
 
-Under **Settings → Lumon**: record order (name or last modified), open mode, trackpad scrolling (zoom or pan), idle drift, open on startup, and collapse left sidebar.
+Under **Settings → Lumon View**: record order (name or last modified), open mode, trackpad scrolling (zoom or pan), idle drift, open on startup, and collapse left sidebar.
 
 </details>
 
