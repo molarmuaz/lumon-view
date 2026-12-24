@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Build artifacts (main.js ships with GitHub releases)
+main.js
+*.js.map
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log
+
+# Local Obsidian test vault
+.obsidian/
+
+notes.md
+
+# Local plugin settings
+data.json
