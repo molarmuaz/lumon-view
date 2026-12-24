@@ -1,6 +1,6 @@
 {
 	"name": "obsidian-lumon",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "Lumon: a Severance-inspired spatial file explorer for Obsidian",
 	"main": "main.js",
 	"type": "module",
