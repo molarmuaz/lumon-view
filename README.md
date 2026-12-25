@@ -10,13 +10,23 @@
 ![Platform](https://img.shields.io/badge/Desktop-only-013356?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-0BSD-50c5e4?style=for-the-badge)
 
-[Tour](#the-tour) · [Install](#install) · [Controls](#controls) · [Development](#development)
+[Install](#install) · [Tour](#the-tour) · [Controls](#controls) · [Contributors](#contributors)
 
 </div>
 
 ---
 
 I use Obsidian, love its open plugin ecosystem, and really love the look of *Severance*. So I rebuilt the show's terminal as a file manager: your real vault, laid out as a zoomable field of records instead of a sidebar list.
+
+## Install
+
+**Lumon View is available in the Obsidian Community Plugin directory.**
+
+1. Open **Settings → Community plugins** in Obsidian.
+2. Select **Browse** and search for **Lumon View**.
+3. Select **Install**, then **Enable**.
+
+[View Lumon View in the Community Plugin directory](https://community.obsidian.md/plugins/lumon-view).
 
 ## The tour
 
@@ -34,12 +44,6 @@ Press <kbd>/</kbd> to search. Open a note, or fly straight to it in the field.
 
 ### Still Obsidian underneath
 Records open in the native editor. Right-click for open, rename, move, reveal or delete. The field updates as your vault changes.
-
-## Install
-
-1. Get `main.js`, `manifest.json` and `styles.css`.
-2. Copy them into `<your-vault>/.obsidian/plugins/lumon-view/`.
-3. Enable **Lumon View** under **Settings → Community plugins**.
 
 ## Controls
 
@@ -63,14 +67,32 @@ Under **Settings → Lumon View**: record order (name or last modified), open mo
 
 </details>
 
-## Development
+## Contributors
+
+Contributions, bug reports and thoughtful suggestions are welcome.
+
+### Development setup
+
+You'll need **Node.js 22+**.
 
 ```bash
+git clone https://github.com/molarmuaz/lumon-view.git
+cd lumon-view
 npm install
 npm run dev     # watch mode
-npm run build   # type-check and bundle
-npm test        # unit tests, Node 22+
+npm run build   # type-check and production bundle
+npm test        # unit tests
 ```
+
+### Testing in Obsidian
+
+For local testing, copy the generated `main.js`, `manifest.json` and `styles.css` into:
+
+```text
+<your-vault>/.obsidian/plugins/lumon-view/
+```
+
+Then enable or reload **Lumon View** under **Settings → Community plugins**. Keep this manual installation workflow for development and testing; regular users should install through the Community Plugin directory.
 
 ---
 
