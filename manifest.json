@@ -1,8 +1,8 @@
 {
 	"id": "lumon-view",
 	"name": "Lumon View",
-	"version": "0.1.1",
-	"minAppVersion": "1.5.0",
+	"version": "0.1.2",
+	"minAppVersion": "1.7.2",
 	"description": "A Severance-inspired spatial archive workstation: navigate your vault as a zoomable field of records with departments in the footer.",
 	"author": "Muaz Ahmed",
 	"isDesktopOnly": true

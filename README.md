@@ -6,7 +6,7 @@
 
 ### *Your outie organizes notes in a tree.<br>Your innie refines records in an infinite CRT field.*
 
-![Obsidian](https://img.shields.io/badge/Obsidian-1.5%2B-01223d?style=for-the-badge&logo=obsidian&logoColor=c8f4fc)
+![Obsidian](https://img.shields.io/badge/Obsidian-1.7.2%2B-01223d?style=for-the-badge&logo=obsidian&logoColor=c8f4fc)
 ![Platform](https://img.shields.io/badge/Desktop-only-013356?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-0BSD-50c5e4?style=for-the-badge)
 

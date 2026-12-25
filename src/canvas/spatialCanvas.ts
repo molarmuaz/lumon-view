@@ -481,9 +481,9 @@ export class SpatialCanvas {
 		const inner = el.createDiv({ cls: "lumon-rec-inner" });
 		const nameEl = inner.createDiv({ cls: "lumon-rec-name", text: file.basename });
 		const len = file.basename.length;
-		if (len > 42) nameEl.style.fontSize = "13px";
-		else if (len > 28) nameEl.style.fontSize = "15px";
-		else if (len > 18) nameEl.style.fontSize = "18px";
+		if (len > 42) nameEl.setCssStyles({ fontSize: "13px" });
+		else if (len > 28) nameEl.setCssStyles({ fontSize: "15px" });
+		else if (len > 18) nameEl.setCssStyles({ fontSize: "18px" });
 		if (i === this.highlightIndex) el.addClass("is-located");
 		return { el, inner, gx: cell.gx, gy: cell.gy };
 	}
@@ -515,8 +515,7 @@ export class SpatialCanvas {
 		this.my = -9999;
 		this.hoverGrid = null;
 		for (const entry of this.rendered.values()) {
-			entry.el.style.transform = "";
-			entry.el.style.zIndex = "";
+			entry.el.setCssStyles({ transform: "", zIndex: "" });
 			entry.el.removeClass("is-near");
 		}
 	}
